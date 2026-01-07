@@ -1,0 +1,27 @@
+/* Podstawowy reset i styl globalny */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background-color: #000;
+  color: #fff;
+  line-height: 1.6;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin-top: 80px;
+}
+
+/* Możesz dodać własne klasy, np. container, sekcje itp. */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}

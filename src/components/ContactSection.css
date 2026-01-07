@@ -1,0 +1,157 @@
+.contact-section {
+  background-color: #000;
+  color: #fff;
+  font-family: "Sora", sans-serif;
+  padding: 80px 0;
+}
+
+.contact-split {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.contact-image {
+  flex: 1;
+  margin-left: -20vw; /* obraz wychodzi poza lewą krawędź */
+  overflow: hidden;
+}
+
+.contact-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% center; /* przycięte z lewej do połowy */
+  transform: scale(1.5); /* przybliżone */
+}
+
+.contact-form-wrapper {
+  flex: 1;
+  padding: 0 40px;
+  margin-left: 5vw;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  color: #f3c161;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.contact-subtitle {
+  font-size: 1rem;
+  color: #fff;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-form input {
+  padding: 12px;
+  background-color: #222;
+  border: 1px solid #333;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.phone-wrapper {
+  display: flex;
+}
+
+.phone-prefix {
+  background-color: #222;
+  border: 1px solid #333;
+  border-right: none;
+  padding: 12px;
+  border-radius: 4px 0 0 4px;
+}
+
+.phone-wrapper input {
+  border-radius: 0 4px 4px 0;
+  border-left: none;
+  flex: 1;
+}
+
+.contact-note {
+  font-size: 0.85rem;
+  color: #ccc;
+  margin-top: -8px;
+  margin-bottom: 16px;
+}
+
+.invoice-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  color: #000;
+  border-radius: 12px;
+  padding: 24px;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.invoice-upload:hover {
+  background-color: #f3f3f3;
+}
+
+.invoice-upload span {
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+/* Przycisk pod uploadem */
+.fee-action-button-wrapper {
+  margin-top: 24px;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #f3c161, #b8ff98);
+  padding: 2px;
+  align-self: center;
+}
+
+.fee-action-button {
+  background: #000;
+  border: none;
+  border-radius: 50px;
+  color: #fff;
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 0 4px 6px rgba(255, 255, 255, 0.2);
+}
+
+.fee-action-button:hover {
+  background-color: rgba(243, 193, 97, 0.1);
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .contact-split {
+    flex-direction: column;
+  }
+  .contact-image,
+  .contact-form-wrapper {
+    flex: initial;
+    width: 100%;
+    margin-left: 0;
+  }
+  .fee-action-button-wrapper {
+    align-self: center;
+  }
+}

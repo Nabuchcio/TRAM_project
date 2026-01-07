@@ -1,0 +1,56 @@
+.fees-section {
+  padding: 50px 0;
+  background-color: #111;
+  font-family: "Sora", sans-serif;
+}
+
+.fees-section .container {
+  padding: 0 40px;
+}
+
+.fees-title {
+  color: #f3c161;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Flexbox: karty rozłożone space-between */
+.fees-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px; /* dodatkowa przestrzeń między kartami */
+}
+
+/* Każda karta bierze po ~30% szerokości kontenera */
+.fee-card {
+  flex: 0 1 30%;
+  background-color: #222;
+  border-radius: 12px;
+  padding: 20px;
+  color: #fff;
+  text-align: center;
+}
+
+/* Styl wewnątrz karty – możesz rozbudować później */
+.fee-card h3 {
+  margin-bottom: 10px;
+  color: #b8ff98;
+}
+
+.fee-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Responsywność: na węższych ekranach przełączamy na kolumny */
+@media (max-width: 768px) {
+  .fees-cards {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .fee-card {
+    flex: 1 1 auto;
+  }
+}

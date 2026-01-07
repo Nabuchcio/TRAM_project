@@ -1,0 +1,83 @@
+.info-section {
+  padding: 40px 20px;
+  background-color: #000;
+  font-family: "Sora", sans-serif;
+}
+
+.info-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+  color: #fff;
+}
+
+.info-title {
+  font-size: 2rem;
+  color: #f3c161;
+  margin-bottom: 20px;
+}
+
+/* Kontener na tekst z animacją rozwijania/zwijania */
+.info-text-wrapper {
+  overflow: hidden;
+  max-height: 150px; /* stan zwinięty */
+  opacity: 0.9;
+  transition: max-height 1.5s ease, opacity 1.5s ease;
+}
+
+.info-text-wrapper.expanded {
+  max-height: 1000px; /* wartość większa niż pełna wysokość tekstu */
+  opacity: 1;
+}
+
+.info-text {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  white-space: pre-line;
+}
+
+/* Wrapper dla przycisku z gradientowym obrysem */
+.toggle-button-wrapper {
+  display: inline-block;
+  border-radius: 50px;
+  padding: 2px; /* odstęp na gradientowy obrys */
+  background: linear-gradient(90deg, #f3c161, #b8ff98);
+}
+
+/* Stylizacja przycisku */
+.toggle-button {
+  background: #000;
+  border: none;
+  border-radius: 50px;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 6px rgba(255, 255, 255, 0.345);
+}
+
+.toggle-button:hover {
+  background-color: rgba(46, 65, 37, 0.47);
+}
+
+/* Tablet */
+@media (max-width: 1280px) {
+  .info-title {
+    font-size: 1.75rem;
+  }
+  .info-text {
+    font-size: 1rem;
+  }
+}
+
+/* Telefon */
+@media (max-width: 768px) {
+  .info-title {
+    font-size: 1.5rem;
+  }
+  .info-text {
+    font-size: 0.9rem;
+  }
+}
